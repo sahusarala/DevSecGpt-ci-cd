@@ -1,4 +1,3 @@
-# DevSecGpt-ci-cd
 # DevSecGPT – AI-Powered Vulnerability Analysis and Automated Remediation Platform
 
 ## 1. Project Overview
@@ -88,7 +87,7 @@ DevSecGPT/
 │   └── Generated scan reports
 │
 ├── docker-compose.yml
-├── .gitignore
+├── DOCKER-START-HERE.txt
 └── README.md
 ```
 
@@ -111,7 +110,7 @@ Recommended:
 
 ## 7. Install Docker Desktop
 
-1. Download Docker Desktop from:
+1. Download Docker Desktop:
 
    https://www.docker.com/products/docker-desktop/
 
@@ -191,19 +190,19 @@ Check the status of the running services.
 
 ### Step 5: Access the Application
 
-Frontend Dashboard:
+**Frontend Dashboard:**
 
 http://localhost:5173
 
-Backend API:
+**Backend API:**
 
 http://localhost:8000
 
-FastAPI Swagger Documentation:
+**FastAPI Swagger Documentation:**
 
 http://localhost:8000/docs
 
-Backend Health Check:
+**Backend Health Check:**
 
 http://localhost:8000/health
 
@@ -231,7 +230,7 @@ postgresql://devsecgpt:devsecgpt123@db:5432/devsecgpt
 
 The PostgreSQL database uses a persistent Docker volume to retain data between container restarts.
 
-Security Note: Change default development credentials before production deployment. Never publish real passwords or API keys in a public repository.
+**Security Note:** Change default development credentials before production deployment. Never publish real passwords or API keys in a public repository.
 
 ## 11. Docker Management Commands
 
@@ -335,7 +334,7 @@ The backend must be configured with the correct Ollama service URL and port.
 
 When running inside Docker, configure the appropriate host address to access Ollama running on the Windows host.
 
-Note: Ollama is managed separately and is not automatically started by the main Docker Compose configuration.
+Note: Ollama is managed separately and is not automatically started by the main application Docker Compose configuration.
 
 ## 13. Security Scanning and CI/CD Integration
 
@@ -510,4 +509,3 @@ By integrating security scanning and AI-assisted analysis into the development l
 GitHub: https://github.com/sahusarala
 
 **Project Title:** DevSecGPT – AI-Powered Vulnerability Analysis and Automated Remediation Platform for Secure CI/CD Pipelines.
- Automated Remediation Platform for Secure CI/CD Pipelines.
